@@ -10,7 +10,7 @@
 
 * * *
 *В классе Crypto хранится объект WorkPool, который содержит список всех рабочих(абстрактный класс Worker). Конкретные рабочие реализованы в классах Cesar и Vig. При вызове Encypt/Decode в классе Crypto происходит разделение строки на n частей и последовательная шифровка/дешифровка рабочими из WorkPool*
-![Task3.png](https://bitbucket.org/repo/8ezbrR/images/2751878847-Task3.png)
+![CryptoUML](https://github.com/divash95/c--tasks/blob/master/img/CryptoUML.png)
 
 
 
@@ -20,7 +20,7 @@
 
 
 ### Интерфейс пользователя 
-![Interface3.png](https://bitbucket.org/repo/8ezbrR/images/3456721107-Interface3.png)
+![CryptoForm](https://github.com/divash95/c--tasks/blob/master/img/CryptoForm.png)
 
 
 
