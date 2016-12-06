@@ -10,7 +10,7 @@
 
 * * *
 *При каждом расширении формулы, она декорировалась определенной операцией, а действие паттерна адаптер реализовано в классах: SubStrRemove и SubStrRemover, где интерфейс одного класса приводится (адаптируется) к интерфейсу второго. Подробную UML-диаграмму проекта вы можете наблюдать ниже:*
-![UML_Diagram_4.jpg](https://bitbucket.org/repo/8ezbrR/images/1172978298-UML_Diagram_4.jpg)
+![StringCalcUML](https://github.com/divash95/c--tasks/blob/master/img/StringCalcUML.jpg)
 
 
 
@@ -20,7 +20,7 @@
 
 
 ### Интерфейс пользователя 
-![main_form.jpg](https://bitbucket.org/repo/8ezbrR/images/3043603095-main_form.jpg)
+![StringCalcForm](https://github.com/divash95/c--tasks/blob/master/img/StringCalcForm.jpg)
 
 
 
