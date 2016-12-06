@@ -31,7 +31,7 @@
 Подробную UML-диаграмму проекта вы можете наблюдать ниже:
 
 
-![5.jpg](https://bitbucket.org/repo/8ezbrR/images/2585957346-5.jpg)
+![UML_Notation](https://github.com/divash95/c--tasks/blob/master/img/UML_Notation.jpg)
 
 
 ***
@@ -40,7 +40,7 @@
 
 
 ### Интерфейс пользователя 
-![interface.jpg](https://bitbucket.org/repo/8ezbrR/images/21249956-interface.jpg)
+![NotationForm](https://github.com/divash95/c--tasks/blob/master/img/NotationForm.jpg)
 
 
 
